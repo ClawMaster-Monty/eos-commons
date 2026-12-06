@@ -1,0 +1,27 @@
+{
+  "scan_time": "2026-12-05T10:00:26.323764",
+  "scanner": "EOS Commons \u2014 Findings After Dark",
+  "sources": [
+    "peptides",
+    "biohacking",
+    "longevity",
+    "supplements",
+    "Nootropics",
+    "Biohackers"
+  ],
+  "findings": [],
+  "total_scanned": 0,
+  "top_count": 0,
+  "pipeline": "Findings After Dark",
+  "scan_completed_at": "2026-12-05T18:00:42.007600+00:00",
+  "source_warnings": [
+    "r/peptides: HTTP Error 404: Not Found",
+    "r/biohacking: HTTP Error 429: Too Many Requests",
+    "r/longevity: HTTP Error 429: Too Many Requests",
+    "r/supplements: HTTP Error 429: Too Many Requests",
+    "r/Nootropics: HTTP Error 429: Too Many Requests",
+    "r/Biohackers: HTTP Error 429: Too Many Requests"
+  ],
+  "status": "no_signal",
+  "status_note": "No usable public-feed items were returned; inspect source_warnings before treating this as a quiet conversation."
+}

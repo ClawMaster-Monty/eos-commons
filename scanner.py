@@ -60,7 +60,13 @@ SUBREDDITS = ["peptides", "biohacking", "longevity", "supplements", "Nootropics"
 def fetch_rss(subreddit):
     """Fetch Reddit RSS feed for a subreddit."""
     url = f"https://www.reddit.com/r/{subreddit}/.rss?limit=25"
-    req = urllib.request.Request(url, headers={"User-Agent": "EOS-Commons/1.0"})
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "EOSCommons-Iris/1.0 (read-only public research; contact@eoscommons.org)",
+            "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8",
+        },
+    )
     try:
         with urllib.request.urlopen(req, timeout=15) as resp:
             return resp.read()
@@ -75,8 +81,8 @@ def parse_rss(xml_data, subreddit):
     try:
         root = ET.fromstring(xml_data)
         ns = {"atom": "http://www.w3.org/2005/Atom"}
-        for entry in root.findall(".//entry"):
-            title = entry.find("title")
+        for entry in root.findall(".//atom:entry", ns):
+            title = entry.find("atom:title", ns)
             title_text = title.text if title is not None and title.text else ""
 
             # Skip stickied/pinned posts and mod announcements
@@ -84,7 +90,7 @@ def parse_rss(xml_data, subreddit):
                 continue
 
             # Get content
-            content_elem = entry.find("content")
+            content_elem = entry.find("atom:content", ns)
             content_text = ""
             if content_elem is not None and content_elem.text:
                 # Strip HTML tags for excerpt
@@ -92,20 +98,22 @@ def parse_rss(xml_data, subreddit):
                 content_text = re.sub(r'\s+', ' ', content_text).strip()[:500]
 
             # Author
-            author_elem = entry.find("author/name") or entry.find("author")
+            author_elem = entry.find("atom:author/atom:name", ns)
+            if author_elem is None:
+                author_elem = entry.find("atom:author", ns)
             author = author_elem.text if author_elem is not None and author_elem.text else "unknown"
             author = author.replace("/u/", "")
 
             # Link
-            link_elem = entry.find("link")
+            link_elem = entry.find("atom:link", ns)
             link = link_elem.get("href") if link_elem is not None else ""
 
             # Published date
-            updated = entry.find("updated")
+            updated = entry.find("atom:updated", ns)
             published = updated.text if updated is not None and updated.text else ""
 
             # Category/tags
-            tags = [cat.get("term", "") for cat in entry.findall("category") if cat.get("term")]
+            tags = [cat.get("term", "") for cat in entry.findall("atom:category", ns) if cat.get("term")]
 
             # Score and comments count from content
             comments_match = re.search(r'(\d+)\s+comments', content_elem.text if content_elem is not None else "")
