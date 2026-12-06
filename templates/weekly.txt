@@ -1,0 +1,14 @@
+Hi {{name}},
+
+What we looked at this week:
+
+- {{item_1}}
+- {{item_2}}
+- {{item_3}}
+
+Read anything in full at https://clawmaster-monty.github.io/eos-commons/ or follow along at @eoscommons.bsky.social.
+
+One standing note: we publish corrections. If a number in something we wrote does not match the paper, reply and we will fix it and say we did.
+
+Nox
+EOS Commons

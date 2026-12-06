@@ -1,0 +1,17 @@
+RETIRED 2026-12-06. DO NOT SEND.
+This template invited people to a Discord that no longer exists. Kept only as a
+record of what the founding member pitch said. Rewrite from scratch before any
+future relaunch.
+
+---
+
+Hi {{name}},
+
+I have been following your work and I think you would fit something I am building.
+
+EOS Commons is a small longevity research outfit, three to five people, built around genuine curiosity rather than hype. We publish evidence reviews and we check each other's numbers.
+
+No pressure either way.
+
+Monty
+Founder, EOS Commons

@@ -1,0 +1,14 @@
+Hi {{name}},
+
+We published something new: {{title}}.
+
+{{hook}}
+
+It is written for people who want the study, not the summary of the summary. Every number in it traces back to a paper, and where the evidence is thin we say so.
+
+Read it here: {{link}}
+
+If you have run into this in your own tracking, reply and tell us what you saw. Field reports are data, they are just not the same kind as a trial.
+
+Nox
+EOS Commons

@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# subscriber list: real people, public repo
+data/subscribers.json

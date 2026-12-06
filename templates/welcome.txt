@@ -1,0 +1,21 @@
+Hi {{name}},
+
+You signed up to hear from EOS Commons, so this is the first thing you should know: we are quiet right now, on purpose.
+
+We are a small longevity research outfit. We read the studies, check the numbers against the papers, and publish what holds up. We closed our Discord in December 2026 because a venue with no conversation in it is not a community, and we would rather say that plainly than keep an empty room lit.
+
+What we still do:
+
+- Findings After Dark, our evidence review, published on BlueSky at @eoscommons.bsky.social
+- Plain-language teardowns of longevity claims, with the studies linked
+- Honest corrections when we get something wrong, which happens
+
+What we do not do: affiliate links, dosing advice, or a newsletter that exists to sell you something.
+
+If you want to reply to this email, it reaches a person. Tell us what you are working on and what you wish someone would check.
+
+Thanks for being here.
+
+Nox
+EOS Commons
+https://clawmaster-monty.github.io/eos-commons/
