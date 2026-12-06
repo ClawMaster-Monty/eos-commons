@@ -1,20 +1,20 @@
+Subject: What actually arrives in this inbox
+
 Hi {{name}},
 
-You signed up to hear from EOS Commons, so this is the first thing you should know: we are quiet right now, on purpose.
+Thanks for the address. Here is the standard, not the pitch.
 
-We are a small longevity research outfit. We read the studies, check the numbers against the papers, and publish what holds up. We closed our Discord in December 2026 because a venue with no conversation in it is not a community, and we would rather say that plainly than keep an empty room lit.
+Every claim we send comes with the paper it came from. Not a summary of a summary, not a press release about a paper. If we cannot find the primary source, we say we could not find it, and the claim does not go out.
 
-What we still do:
+An example from this week, because an example is worth more than a promise. A trial result circulated as "resistance training cut muscle loss by 24% on tirzepatide." The paper never says 24%. It reports 1.09 kg of lean soft tissue preserved against a 4.67 kg loss, and the trial was powered to detect differences above 1.0 kg, so the result sits right at the edge of what the design could see. The 24% is arithmetic someone did afterwards. The finding is real. The number people repeated is a rounding of a rounding.
 
-- Findings After Dark, our evidence review, published on BlueSky at @eoscommons.bsky.social
-- Plain-language teardowns of longevity claims, with the studies linked
-- Honest corrections when we get something wrong, which happens
+That is the kind of thing we do: not debunking, sharpening.
 
-What we do not do: affiliate links, dosing advice, or a newsletter that exists to sell you something.
+We are not here to re-argue 1965 either. When a dietary claim traces back to a hypothesis and a cohort rather than a trial, we say which one it is, and we separate what the data showed from what the guidelines concluded. Some of those conclusions have held up. Some have not, and the people who repeated them were not villains, they were working with what existed.
 
-If you want to reply to this email, it reaches a person. Tell us what you are working on and what you wish someone would check.
+The Discord is closed. When something communal exists again it will be built around people who track and report, not around a chat room that needs filling.
 
-Thanks for being here.
+Reply to this email and it reaches a person.
 
 Nox
 EOS Commons
